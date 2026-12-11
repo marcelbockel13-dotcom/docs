@@ -170,6 +170,21 @@ E-Mail: <a href="mailto:marcel.bockel13@gmail.com">marcel.bockel13@gmail.com</a>
     <td>Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der App)</td>
   </tr>
   <tr>
+    <td><em>[R29]</em> „Freunde finden“ (freiwillig): Telefonnummern und E-Mail-Adressen aus deinem Adressbuch, nur nach deiner Freigabe des Kontaktzugriffs und wenn du den Abgleich startest. Namen und andere Felder verlassen dein Gerät nicht. Die Werte werden auf dem Gerät vereinheitlicht und verschlüsselt an unseren Server (Cloud Functions, Frankfurt) geschickt, dort nur mit einem geheimen Schlüssel in Prüfsummen (HMAC-SHA256) umgerechnet und mit dem Verzeichnis verglichen. Zurück kommen nur Treffer (Vorname). <strong>Die gesendeten Werte werden weder gespeichert noch protokolliert.</strong> Gespeichert wird je Konto nur ein Tageszähler (höchstens drei Abgleiche am Tag); auf deinem Gerät die Vorschläge und der Zeitpunkt des letzten Abgleichs (still erneut höchstens alle sieben Tage).</td>
+    <td>Dir zeigen, wer aus deinem Adressbuch schon Sponti nutzt. Ein Treffer ist nur ein Vorschlag; befreundet seid ihr erst nach Anfrage und Annahme.</td>
+    <td>Art. 6 Abs. 1 lit. a DSGVO (deine Einwilligung); für die Nummern und Adressen deiner Kontakte, die nur kurz und als Prüfsumme verarbeitet werden: lit. f (berechtigtes Interesse)</td>
+  </tr>
+  <tr>
+    <td><em>[R29]</em> „Finden lassen“ (freiwillig): deine eigene Handynummer, bestätigt per SMS-Code über Firebase Authentication, und/oder deine bestätigte E-Mail-Adresse (bei Apples versteckter Adresse nur die Nummer). Die Nummer liegt bei Firebase Authentication an deinem Konto; im Verzeichnis (<code>contactIndex</code>) steht nur eine Prüfsumme (HMAC), kein Klartext, nicht in deinem Profil und für niemanden lesbar. Gegen Missbrauch speichern wir die Zeitpunkte deiner SMS-Anforderungen der letzten sieben Tage (höchstens drei am Tag, fünf in der Woche, ohne Nummer). SMS nur an deutsche Nummern.</td>
+    <td>Damit Leute, die deine Nummer oder Adresse im Adressbuch haben, dich als Vorschlag sehen können; Missbrauch des SMS-Versands verhindern</td>
+    <td>Art. 6 Abs. 1 lit. a DSGVO (Einwilligung); SMS-Zähler: lit. f (berechtigtes Interesse an einem sicheren Dienst)</td>
+  </tr>
+  <tr>
+    <td><em>[R29]</em> „Für diese Kontakte unsichtbar“: von dir ausgewählte Kontakte, gespeichert nur als Prüfsummen ihrer Nummern bzw. Adressen in deinem privaten Bereich; die Namen bleiben auf deinem Gerät</td>
+    <td>Diese Personen bekommen dich nicht als Vorschlag. Wirkt nur gegenüber Leuten, die selbst bei Sponti gefunden werden können.</td>
+    <td>Art. 6 Abs. 1 lit. a DSGVO</td>
+  </tr>
+  <tr>
     <td>Blockierungen: wen du blockiert hast</td>
     <td>Damit ihr gegenseitig keine Pläne, Zeitfenster und Mitteilungen mehr voneinander bekommt</td>
     <td>Art. 6 Abs. 1 lit. b DSGVO</td>
@@ -205,11 +220,12 @@ E-Mail: <a href="mailto:marcel.bockel13@gmail.com">marcel.bockel13@gmail.com</a>
   <li><strong>Ausgewählte Personen:</strong> Wenn du einen Plan oder ein Zeitfenster nur für bestimmte Leute freigibst, sehen nur diese ihn.</li>
   <li><strong>Blockierte Personen</strong> sehen deine Pläne, Zeitfenster und Reisen nicht mehr, und du ihre nicht. Sie erfahren nicht, dass du sie blockiert hast. Auch wer gemeldet wird, erfährt davon nichts.</li>
   <li><strong>Der genaue Standort wird nie geteilt.</strong> Andere sehen höchstens einen Ortsnamen und eine grobe Entfernung. Geplante Reisen sieht niemand vorher, außer du lässt Freunde dort Bescheid bekommen.</li>
+  <li><em>[R29]</em> <strong>Über Kontakte finden:</strong> Wer dich im Adressbuch hat und „Freunde finden“ nutzt, sieht dich nur dann als Vorschlag (Vorname, Profilbild), wenn du „Finden lassen“ eingeschaltet hast, ihr noch nicht befreundet seid, euch nicht blockiert habt und du ihn nicht ausgeblendet hast. Deine Nummer oder Adresse sieht dabei niemand, und du erfährst nicht, wer dich im Adressbuch hat.</li>
   <li><strong>Private Angaben</strong> wie deine E-Mail-Adresse (falls du dich per E-Mail anmeldest), Benachrichtigungseinstellungen, Interessen, gespeicherte Personenauswahlen, Blockierungen, ausgeblendete Pläne und dein Heimatort sind für niemanden außer dir sichtbar.</li>
 </ul>
 
 <h3>5. Dienstleister</h3>
-<p>Für Betrieb und Speicherung wird Google Firebase eingesetzt (Anbieter: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland). Genutzt werden Firebase Authentication (auch für den Versand der Mails zum Bestätigen der Adresse und zum Zurücksetzen des Passworts), Firebase Hosting (für die Seiten zum Bestätigen der Adresse und Zurücksetzen des Passworts sowie für die Seite, die ein Einladungslink öffnet, wenn Sponti noch nicht installiert ist; sie zeigt nur den Code aus dem Link und speichert nichts), Cloud Firestore, Cloud Functions, Cloud Messaging, Crashlytics und Analytics. Mit Google besteht ein Auftragsverarbeitungsvertrag nach Art. 28 DSGVO.</p>
+<p>Für Betrieb und Speicherung wird Google Firebase eingesetzt (Anbieter: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland). Genutzt werden Firebase Authentication (auch für den Versand der Mails zum Bestätigen der Adresse und zum Zurücksetzen des Passworts sowie <em>[R29]</em> der SMS mit dem Bestätigungscode für deine Handynummer), Firebase Hosting (für die Seiten zum Bestätigen der Adresse und Zurücksetzen des Passworts sowie für die Seite, die ein Einladungslink öffnet, wenn Sponti noch nicht installiert ist; sie zeigt nur den Code aus dem Link und speichert nichts), Cloud Firestore, Cloud Functions, Cloud Messaging, Crashlytics und Analytics. Mit Google besteht ein Auftragsverarbeitungsvertrag nach Art. 28 DSGVO.</p>
 <p>Die Daten werden vorrangig in Rechenzentren in der Europäischen Union verarbeitet. Eine Übermittlung in die USA kann nicht vollständig ausgeschlossen werden; sie stützt sich auf die Standardvertragsklauseln der EU-Kommission sowie auf die Zertifizierung von Google LLC unter dem EU-US Data Privacy Framework.</p>
 <p>Push-Mitteilungen werden über den Dienst Apple Push Notification service zugestellt (Apple Distribution International Ltd., Hollyhill Industrial Estate, Cork, Irland). Die App wird über den App Store verteilt, Vorabversionen über Apple TestFlight.</p>
 
@@ -219,13 +235,14 @@ E-Mail: <a href="mailto:marcel.bockel13@gmail.com">marcel.bockel13@gmail.com</a>
   <li>Verfügbarkeiten gelten höchstens bis zum Folgetag.</li>
   <li>Vergangene Reisen werden einen Tag nach ihrem Ende gelöscht.</li>
   <li>Das Mitteilungsprotokoll wird nach sieben Tagen gelöscht.</li>
+  <li><em>[R29]</em> Beim Abgleich gesendete Nummern und Adressen deiner Kontakte werden nicht gespeichert. Die Verzeichnis-Einträge von „Finden lassen“ bleiben, bis du es ausschaltest (dann sofort gelöscht) oder dein Konto löschst; die Ausblend-Liste, bis du sie änderst oder dein Konto löschst; die Zeitpunkte der SMS-Anforderungen höchstens sieben Tage.</li>
   <li>Konto (samt E-Mail-Adresse, falls du dich per E-Mail anmeldest), Profil, Interessen, Blockierungen und Gruppenzugehörigkeiten bleiben bestehen, bis du sie änderst oder dein Konto löschst.</li>
   <li>Gastkonten bleiben bestehen, bis du sie sicherst oder löschst. Ein nicht gesichertes Gastkonto lässt sich nach dem Löschen der App oder auf einem anderen Gerät nicht wiederherstellen.</li>
   <li>Feedback und Meldungen werden gespeichert, bis sie bearbeitet sind, und beim Löschen deines Kontos mit gelöscht.</li>
 </ul>
 
 <h3>7. Konto löschen</h3>
-<p>Du kannst dein Konto jederzeit in der App löschen: Einstellungen, ganz unten „Konto löschen“. Das gilt auch für Gastkonten. Dabei werden deine Anmeldedaten (auch eine hinterlegte E-Mail-Adresse), dein Profil, deine Zeitfenster, Reisen und Interessen, deine eigenen Pläne und deine Teilnahmen, deine Blockierungen sowie dein Feedback und deine Meldungen entfernt, du wirst aus allen Gruppen ausgetragen, und bei Anmeldung über Apple wird diese widerrufen. Meldungen anderer über dich bleiben bestehen, bis sie bearbeitet sind. Alternativ genügt eine E-Mail an die oben genannte Adresse. Wie das genau geht und was danach noch kurz bleibt: <a href="konto-loeschen.html">Konto löschen</a>.</p>
+<p>Du kannst dein Konto jederzeit in der App löschen: Einstellungen, ganz unten „Konto löschen“. Das gilt auch für Gastkonten. Dabei werden deine Anmeldedaten (auch eine hinterlegte E-Mail-Adresse), dein Profil, deine Zeitfenster, Reisen und Interessen, deine eigenen Pläne und deine Teilnahmen, deine Blockierungen, <em>[R29]</em> deine Einträge für „Über Kontakte finden“ und deine Ausblend-Liste sowie dein Feedback und deine Meldungen entfernt, du wirst aus allen Gruppen ausgetragen, und bei Anmeldung über Apple wird diese widerrufen. Meldungen anderer über dich bleiben bestehen, bis sie bearbeitet sind. Alternativ genügt eine E-Mail an die oben genannte Adresse. Wie das genau geht und was danach noch kurz bleibt: <a href="konto-loeschen.html">Konto löschen</a>.</p>
 
 <h3>8. Deine Rechte</h3>
 <p>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21). Erteilte Einwilligungen kannst du jederzeit mit Wirkung für die Zukunft widerrufen, etwa indem du den Standortzugriff oder die Mitteilungen in den iOS-Einstellungen deaktivierst.</p>
