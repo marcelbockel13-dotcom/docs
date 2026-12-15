@@ -79,7 +79,7 @@
 <main>
 
 <h1>Sponti</h1>
-<p class="lead">Datenschutzerklärung und Impressum. Stand: 13. Dezember 2026</p>
+<p class="lead">Datenschutzerklärung und Impressum. Stand: 15. Dezember 2026</p>
 
 <nav>
   <a href="#datenschutz">Datenschutzerklärung</a>
@@ -108,7 +108,7 @@ E-Mail: <a href="mailto:marcel.bockel13@gmail.com">marcel.bockel13@gmail.com</a>
 <table>
   <tr><th>Daten</th><th>Zweck</th><th>Rechtsgrundlage</th></tr>
   <tr>
-    <td>Konto: Nutzerkennung, Zeitpunkt der Erstellung, Anmeldeweg: über Apple (Name, sofern freigegeben; eine E-Mail-Adresse wird dabei nicht abgefragt) und/oder per E-Mail und Passwort (deine E-Mail-Adresse; das Passwort speichert Firebase Authentication nicht im Klartext, sondern nur als Hash, Sponti selbst kennt es nicht). Startest du als Gast, legt Firebase Authentication ein Konto ohne Anmeldedaten an: Es gibt nur eine zufällige Nutzerkennung, keine E-Mail-Adresse, keinen Namen von Apple oder Google und kein Passwort. Das Gastkonto hängt an diesem Gerät. Sicherst du es später mit Apple, Google oder E-Mail und Passwort, bleibt die Kennung gleich und es kommen die dafür genannten Daten hinzu.</td>
+    <td>Konto: Nutzerkennung, Zeitpunkt der Erstellung, Anmeldeweg: über Apple (Name, sofern freigegeben; eine E-Mail-Adresse wird dabei nicht abgefragt), über Google (Name, E-Mail-Adresse und Google-Kennung, siehe 5.) und/oder per E-Mail und Passwort (deine E-Mail-Adresse; das Passwort speichert Firebase Authentication nicht im Klartext, sondern nur als Hash, Sponti selbst kennt es nicht). Startest du als Gast, legt Firebase Authentication ein Konto ohne Anmeldedaten an: Es gibt nur eine zufällige Nutzerkennung, keine E-Mail-Adresse, keinen Namen von Apple oder Google und kein Passwort. Das Gastkonto hängt an diesem Gerät. Sicherst du es später mit Apple, Google oder E-Mail und Passwort, bleibt die Kennung gleich und es kommen die dafür genannten Daten hinzu.</td>
     <td>Anmeldung und Zuordnung deiner Inhalte</td>
     <td>Art. 6 Abs. 1 lit. b DSGVO (Vertrag)</td>
   </tr>
@@ -241,12 +241,13 @@ E-Mail: <a href="mailto:marcel.bockel13@gmail.com">marcel.bockel13@gmail.com</a>
   <li><strong>Ausgewählte Personen:</strong> Wenn du einen Plan oder ein Zeitfenster nur für bestimmte Leute freigibst, sehen nur diese ihn.</li>
   <li><strong>Blockierte Personen</strong> sehen deine Pläne, Zeitfenster und Reisen nicht mehr, und du ihre nicht. Sie erfahren nicht, dass du sie blockiert hast. Auch wer gemeldet wird, erfährt davon nichts.</li>
   <li>Dein Standort wird nie laufend geteilt. Andere sehen bei deinem Profil höchstens einen Ortsnamen und eine grobe Entfernung. Einen genauen Treffpunkt (Adresse, Koordinaten, „Wo ich gerade bin“) sehen nur die Person, die den Plan erstellt hat, und die Zugesagten. Geplante Reisen sieht niemand vorher, außer du lässt Freunde dort Bescheid bekommen.</li>
-  <li><strong>Private Angaben</strong> wie deine E-Mail-Adresse (falls du dich per E-Mail anmeldest), Benachrichtigungseinstellungen, Interessen, gespeicherte Personenauswahlen, Blockierungen, ausgeblendete Pläne und dein Heimatort sind für niemanden außer dir sichtbar.</li>
+  <li><strong>Private Angaben</strong> wie deine E-Mail-Adresse (falls du dich per E-Mail oder mit Google anmeldest), Benachrichtigungseinstellungen, Interessen, gespeicherte Personenauswahlen, Blockierungen, ausgeblendete Pläne und dein Heimatort sind für niemanden außer dir sichtbar.</li>
 </ul>
 
 <h3>5. Dienstleister</h3>
 <p>Für Betrieb und Speicherung wird Google Firebase eingesetzt (Anbieter: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland). Genutzt werden Firebase Authentication (auch für den Versand der Mails zum Bestätigen der Adresse und zum Zurücksetzen des Passworts), Firebase Hosting (für die Seiten zum Bestätigen der Adresse und Zurücksetzen des Passworts sowie für die Einladungsseite und Plan-Links, siehe oben), Cloud Firestore, Cloud Functions, Cloud Messaging, Crashlytics und Analytics. Mit Google besteht ein Auftragsverarbeitungsvertrag nach Art. 28 DSGVO.</p>
 <p>Firebase Authentication verschickt außerdem SMS-Codes zum Bestätigen einer Handynummer und prüft dabei das Gerät (Apple Push Notification service bzw. Google Play Integrity, ersatzweise Google reCAPTCHA). Ortsnamen zu gerundeten Positionen schlägt die App über den Kartendienst von Apple nach. Cloud Functions laufen in der Region Frankfurt (europe-west3).</p>
+<p><strong>Anmeldung mit Google:</strong> Du kannst dich mit deinem Google-Konto anmelden (Anbieter: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland). Tippst du auf „Mit Google anmelden“, öffnet sich das Anmeldefenster von Google. Google übermittelt uns dabei deinen Namen, deine E-Mail-Adresse und eine Kennung deines Google-Kontos. Wir nutzen diese Angaben nur, um dein Konto anzulegen und dich anzumelden: Den Vornamen schlägt die App beim Einrichten vor (du kannst ihn ändern), E-Mail-Adresse und Kennung dienen nur deinem Zugang und sind für andere nicht sichtbar. Gespeichert werden sie bei Firebase Authentication. Dein Profilbild verwenden wir nicht: Die Bildadresse, die Google mitschickt, entfernen wir aus deinem Konto; im Anmeldeeintrag von Firebase Authentication bleibt sie stehen, Sponti liest oder zeigt sie aber nie. Über die Anmeldung hinaus geben wir keine Daten an Google weiter und erhalten keinen Zugriff auf weitere Inhalte deines Google-Kontos. Rechtsgrundlage ist die Bereitstellung deines Kontos (Art. 6 Abs. 1 lit. b DSGVO). Löschst du dein Konto, trennen wir auch die Verbindung zu Google; du kannst den Zugriff außerdem jederzeit unter myaccount.google.com → „Sicherheit“ → „Drittanbieter-Apps“ entfernen. Wie Google selbst mit deinen Daten umgeht: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
 <p>Die Daten werden vorrangig in Rechenzentren in der Europäischen Union verarbeitet. Eine Übermittlung in die USA kann nicht vollständig ausgeschlossen werden; sie stützt sich auf die Standardvertragsklauseln der EU-Kommission sowie auf die Zertifizierung von Google LLC unter dem EU-US Data Privacy Framework.</p>
 <p>Push-Mitteilungen werden über den Dienst Apple Push Notification service zugestellt (Apple Distribution International Ltd., Hollyhill Industrial Estate, Cork, Irland). Die App wird über den App Store verteilt, Vorabversionen über Apple TestFlight.</p>
 
@@ -256,7 +257,7 @@ E-Mail: <a href="mailto:marcel.bockel13@gmail.com">marcel.bockel13@gmail.com</a>
   <li>Verfügbarkeiten gelten höchstens bis zum Folgetag.</li>
   <li>Vergangene Reisen werden einen Tag nach ihrem Ende gelöscht.</li>
   <li>Das Mitteilungsprotokoll wird nach sieben Tagen gelöscht.</li>
-  <li>Konto (samt E-Mail-Adresse, falls du dich per E-Mail anmeldest), Profil, Interessen, Blockierungen und Gruppenzugehörigkeiten bleiben bestehen, bis du sie änderst oder dein Konto löschst.</li>
+  <li>Konto (samt E-Mail-Adresse, falls du dich per E-Mail oder mit Google anmeldest), Profil, Interessen, Blockierungen und Gruppenzugehörigkeiten bleiben bestehen, bis du sie änderst oder dein Konto löschst.</li>
   <li>Gastkonten bleiben bestehen, bis du sie sicherst oder löschst. Ein nicht gesichertes Gastkonto lässt sich nach dem Löschen der App oder auf einem anderen Gerät nicht wiederherstellen.</li>
   <li>Feedback und Meldungen werden gespeichert, bis sie bearbeitet sind, und beim Löschen deines Kontos mit gelöscht.</li>
   <li>Abdrücke für „Finden lassen“ bleiben, bis du die Funktion ausschaltest oder dein Konto löschst; der tägliche Abgleich-Zähler und die Zeitpunkte von SMS-Anforderungen bis zum Löschen des Kontos.</li>
@@ -265,7 +266,7 @@ E-Mail: <a href="mailto:marcel.bockel13@gmail.com">marcel.bockel13@gmail.com</a>
 </ul>
 
 <h3>7. Konto löschen</h3>
-<p>Du kannst dein Konto jederzeit in der App löschen: Einstellungen, ganz unten „Konto löschen“. Das gilt auch für Gastkonten. Dabei werden deine Anmeldedaten (auch eine hinterlegte E-Mail-Adresse), dein Profil, deine Zeitfenster, Reisen und Interessen, deine eigenen Pläne und deine Teilnahmen, deine Blockierungen sowie dein Feedback und deine Meldungen entfernt, du wirst aus allen Gruppen ausgetragen, und bei Anmeldung über Apple wird diese widerrufen. Meldungen anderer über dich bleiben bestehen, bis sie bearbeitet sind. Alternativ genügt eine E-Mail an die oben genannte Adresse. Wie das genau geht und was danach noch kurz bleibt: <a href="konto-loeschen.html">Konto löschen</a>.</p>
+<p>Du kannst dein Konto jederzeit in der App löschen: Einstellungen, ganz unten „Konto löschen“. Das gilt auch für Gastkonten. Dabei werden deine Anmeldedaten (auch eine hinterlegte E-Mail-Adresse), dein Profil, deine Zeitfenster, Reisen und Interessen, deine eigenen Pläne und deine Teilnahmen, deine Blockierungen sowie dein Feedback und deine Meldungen entfernt, du wirst aus allen Gruppen ausgetragen, bei Anmeldung über Apple wird diese widerrufen, und bei Anmeldung über Google wird die Verbindung zu deinem Google-Konto getrennt. Meldungen anderer über dich bleiben bestehen, bis sie bearbeitet sind. Alternativ genügt eine E-Mail an die oben genannte Adresse. Wie das genau geht und was danach noch kurz bleibt: <a href="konto-loeschen.html">Konto löschen</a>.</p>
 
 <h3>8. Deine Rechte</h3>
 <p>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21). Erteilte Einwilligungen kannst du jederzeit mit Wirkung für die Zukunft widerrufen, etwa indem du den Standortzugriff oder die Mitteilungen in den iOS-Einstellungen deaktivierst.</p>
